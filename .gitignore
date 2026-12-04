@@ -13,7 +13,8 @@ env/
 .streamlit/secrets.toml
 
 # Generated figures
-figure/
+figure/*
+!figure/aco_convergence.png
 
 # Jupyter
 .ipynb_checkpoints/
