@@ -7,3 +7,4 @@ streamlit-folium
 googlemaps
 python-dotenv
 jupyter
+request
